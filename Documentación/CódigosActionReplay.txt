@@ -1,0 +1,35 @@
+﻿o-----------------------------------o
+| Pokémon Renegade Platinum         |
+| Códigos Action Replay (v1.3.0)    |
+o-----------------------------------o
+
+=========================================================
+General
+=========================================================
+- Aquí encontrarás algunos códigos Action Replay que pueden serte útiles para acelerar el juego.
+- Ten en cuenta que el ID del juego es diferente al Platino original. Lo encontrarás con el programa R4 Cheat Code Editor, si lo necesitas.
+- En Following Renegade Platinum QoL (ES), las zonas del juego que modifican estos códigos no han cambiado, así que deberían funcionar, pero no se han probado.
+
+=========================================================
+Texto Instantáneo
+=========================================================
+Con este código, el texto aparecerá automáticamente, en vez de aparecer rápido.
+Ten en cuenta que si lo usas, dejarás de oir ciertos sonidos (como por ejemplo, el sonido tras una evolución).
+
+120023FC 00002100
+1201D97E 00001C0C
+1201D980 00004818
+1201D9AE 0000BD10
+0201D9B0 E7E53C2D
+1201D9BE 0000D0DF
+1201D9CA 0000E7F1
+
+=========================================================
+Animación Barra PS
+=========================================================
+Este código hará que las barras de PS disminuyan automáticamente, en vez de bajar gradualmente.
+Solo funcionará cuando la barra de PS esté en cierto punto.
+
+12268178 00001C20
+12268186 00001C20
+12085734 00001C21

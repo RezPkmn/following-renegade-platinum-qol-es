@@ -1,0 +1,68 @@
+﻿o-----------------------------------o
+| Pokémon Renegade Platinum         |
+| Cambios evolutivos (v1.3.0)       |
+o-----------------------------------o
+
+=========================================================
+Evolución usando Objetos
+=========================================================
+"Usar" en este contexto significa que puede usarse exactamente igual que una piedra evolutiva (como la Piedra Fuego).
+
+- Poliwhirl: Ahora puede evolucionar a Politoed usando una Roca del Rey.
+- Slowpoke: Ahora puede evolucionar a Slowking usando una Roca del Rey.
+- Onix: Ahora puede evolucionar a Steelix usando un Revestimiento Metálico.
+- Rhydon: Ahora puede evolucionar a Rhyperior usando un Protector.
+- Seadra: Ahora puede evolucionar a Kingdra usando una Escamadragón.
+- Scyther: Ahora puede evolucionar a Scizor usando un Revestimiento Metálico.
+- Electabuzz: Ahora puede evolucionar a Electivire usando un Electrizador.
+- Magmar: Ahora puede evolucionar a Magmortar usando un Magmatizador.
+- Porygon: Ahora puede evolucionar a Porygon2 usando una Mejora.
+- Porygon2: Ahora puede evolucionar a Porygon-Z usando un Discoxtraño.
+- Feebas: Ahora puede evolucionar a Milotic usando una Escama Bella.
+- Dusclops: Ahora puede evolucionar a Dusknoir usando una Telaterrible.
+- Clamperl: Ahora puede evolucionar a Huntail usando un Diente Marino.
+- Clamperl: Ahora puede evolucionar a Gorebyss usando una Escama Marina.
+
+=========================================================
+Evolución por Nivel
+=========================================================
+- Ponyta: Ahora evoluciona a Rapidash en el Nivel 35.
+- Slowpoke: Ahora evoluciona a Slowbro en el Nivel 33.
+- Grimer: Ahora evoluciona a Muk en el Nivel 35.
+- Rhyhorn: Ahora evoluciona a Rhydon en el Nivel 36.
+- Omanyte: Ahora evoluciona a Omastar en el Nivel 30.
+- Kabuto: Ahora evoluciona a Kabutops en el Nivel 30.
+- Slugma: Ahora evoluciona a Magcargo en el Nivel 32.
+- Aron: Ahora evoluciona a Lairon en el Nivel 24.
+- Lairon: Ahora evoluciona a Aggron en el Nivel 40.
+- Meditite: Ahora evoluciona a Medicham en el Nivel 33.
+- Wailmer: Ahora evoluciona a Wailord en el Nivel 36.
+- Trapinch: Ahora evoluciona a Vibrava en el Nivel 30.
+- Baltoy: Ahora evoluciona a Claydol en el Nivel 32.
+- Lileep: Ahora evoluciona a Cradily en el Nivel 30.
+- Anorith: Ahora evoluciona a Armaldo en el Nivel 30.
+- Shuppet: Ahora evoluciona a Banette en el Nivel 32.
+- Duskull: Ahora evoluciona a Dusclops en el Nivel 32.
+- Snorunt: Ahora evoluciona a Glalie en el Nivel 32.
+- Spheal: Ahora evoluciona a Sealeo en el Nivel 24.
+- Sealeo: Ahora evoluciona a Walrein en el Nivel 40.
+- Glameow: Ahora evoluciona a Purugly en el Nivel 32.
+- Stunky: Ahora evoluciona a Skuntank en el Nivel 32.
+- Skorupi: Ahora evoluciona a Drapion en el Nivel 30.
+- Croagunk: Ahora evoluciona a Toxicroak en el Nivel 33.
+
+=========================================================
+Cambios en la forma de evolucionar
+=========================================================
+- Kadabra: Ahora puede evolucionar a Alakazam en el Nivel 36.
+- Machoke: Ahora puede evolucionar a Machamp en el Nivel 36.
+- Graveler: Ahora puede evolucionar a Golem en el Nivel 36.
+- Haunter: Ahora puede evolucionar a Gengar en el Nivel 36.
+- Eevee: Ahora solo evoluciona a Espeon con la Piedra Solar.
+- Eevee: Ahora solo evoluciona a Umbreon con la Piedra Lunar.
+- Eevee: Ahora solo evoluciona a Leafeon con la Piedra Hoja.
+- Eevee: Ahora solo evoluciona a Glaceon con la Piedra Hielo.
+- Feebas: Ahora puede evolucionar a Milotic usando una Escama Bella.
+- Budew: Ahora evoluciona a Roselia con Felicidad al máximo independientemente de la hora.
+- Chingling: Ahora evoluciona a Chimecho con Felicidad al máximo independientemente de la hora.
+- Riolu: Ahora evoluciona a Lucario con Felicidad al máximo independientemente de la hora.

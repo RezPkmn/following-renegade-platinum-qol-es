@@ -1,0 +1,41 @@
+﻿o-------------------------------------o
+| Pokémon Renegade Platinum           |
+| Frequently Asked Questions (v1.3.0) |
+o-------------------------------------o
+
+===================================================================================================
+P: ¿Puedo randomizar Renegade Platinum?
+===================================================================================================
+- No, no es posible hacerlo con el Universal Pokémon Randomizer.
+- "Archivos expandidos" significa que la ubicación de los archivos internos es distinta a lo habitual, y el U.P.R no sabe qué hacer frente a esto.
+- Aun así, puedes hacerlo manualmente reemplazando archivos de un Platino normal randomizado (ROM de USA). Sigue las instrucciones del documento "Instrucciones para Randomizar".
+- Ese método está pensado para el Renegade Platinum normal y no se ha probado con Following Renegade Platinum QoL (ES). Haz siempre una copia de tu ROM y de tu partida.
+
+===================================================================================================
+P: ¿Afecta el cambio de probabilidad de Pokémon variocolor al Pokéradar?
+===================================================================================================
+- No, el Pokéradar funciona con su propio RNG, lo que hará que aparezca hierba brillante cuando salga el número correcto.
+
+===================================================================================================
+P: ¿Puedo obtener a <cualquier Pokémon> variocolor?
+===================================================================================================
+- Sí, todos los Pokémon pueden ser variocolor. (La probabilidad depende del parche que elijas: 1/100, 1/500 o 1/4096).
+- Necesitarás hacer soft-resets para obtener a los Pokémon únicos varicolor (Giratina, etc). Los save states no cambian el RNG, así que no lo intentes de esa manera.
+
+===================================================================================================
+P: Hay una especie de distorsión gráfica en la hierba cuando ando... ¿Es esto un bug?
+===================================================================================================
+- Es un bug, pero no por el hack, sino por el emulador que estés usando (pasa especialmente en DeSmuME).
+- Este bug es únicamente gráfico y se quitará al refrescar la pantalla.
+- Esto también pasa en la versión de Pokémon Platino original.
+
+===================================================================================================
+P: He acabado el evento del Equipo Galaxia en Ciudad Vetusta y estoy atascado. ¿Qué hago ahora?
+===================================================================================================
+- Ve a la Tienda de Bicis de Ciudad Vetusta y habla con el vendedor. Así deberías poder pasar de la Ruta 206.
+
+===================================================================================================
+P: ¿Por qué no puedo ir a Ciudad Canal? ¿Adónde voy ahora?
+===================================================================================================
+- Tienes que ir al Parque Compi antes de ir a Ciudad Canal.
+- Asegúrate de hablar con todos los NPCs del Parque Compi. ¡Necesitas un objeto específico para poder pasar a Ciudad Canal!
