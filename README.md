@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36333647/README.md)
 # Following Renegade Platinum QoL (ES)
 
 Edición en español de **Pokémon Following Renegade Platinum** con mejoras de calidad de vida, un Kit de Entrenador ampliado y tres tasas de shiny a elegir.
@@ -7,6 +8,7 @@ Combina la dificultad de Renegade Platinum (Drayano), el sistema de Pokémon aco
 > **Aquí no hay ROMs.** Solo se distribuyen parches `.xdelta`. Necesitas tu propia copia de Pokémon Platinum (USA), volcada de tu cartucho.
 
 > **Hecho con ayuda de IA.** La parte técnica de lo nuevo (código, ensamblador, herramientas y parches) se hizo con ayuda de IA.
+
 ## Versiones
 
 Las tres versiones son idénticas salvo la probabilidad de shiny.
@@ -124,8 +126,7 @@ El texto del Profesor al empezar partida y la información del PC de la casa del
 
 ## Documentación de Renegade Platinum
 
-<!-- Pega aquí la documentación de la versión base de Renegade Platinum:
-     cambios de Pokémon, entrenadores, objetos, movimientos, Pokémon salvajes, etc. -->
+En la carpeta [`Documentación`](Documentación) está la documentación de Renegade Platinum v1.3.0: Pokémon salvajes, equipos de los entrenadores, cambios de Pokémon, movimientos, tipos, objetos, evoluciones, intercambios y eventos especiales. Este parche no cambia nada de eso, así que sigue siendo válida. Los datos que sí cambian en esta edición (tasa de shiny y Kit de Entrenador) ya están corregidos en esos documentos.
 
 Documentación oficial de Renegade Platinum: https://pastebin.com/u/RenegadePlatinum
 
