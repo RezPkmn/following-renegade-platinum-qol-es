@@ -6,7 +6,7 @@ Combina la dificultad de Renegade Platinum (Drayano), el sistema de Pokémon aco
 
 > **Aquí no hay ROMs.** Solo se distribuyen parches `.xdelta`. Necesitas tu propia copia de Pokémon Platinum (USA), volcada de tu cartucho.
 
-> **Hecho con ayuda de IA.** La parte técnica de lo nuevo (código, ensamblador, herramientas y parches) se hizo con Claude, el asistente de IA de Anthropic. Mi parte ha sido decidir qué hacer, diseñar cada función y probarlo todo en el juego.
+> **Hecho con ayuda de IA.** La parte técnica de lo nuevo (código, ensamblador, herramientas y parches) se hizo con ayuda de IA. Mi parte ha sido decidir qué hacer, diseñar cada función y probarlo todo en el juego.
 
 ## Versiones
 
