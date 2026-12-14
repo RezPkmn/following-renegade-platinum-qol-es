@@ -1,0 +1,110 @@
+=====================================================================
+  CÓMO PARCHEAR - Following Renegade Platinum QoL (ES)
+=====================================================================
+
+Este parche NO incluye el juego. Necesitas tu propia copia de
+Pokémon Platinum (USA), volcada de tu cartucho.
+
+
+---------------------------------------------------------------------
+ 1. LO QUE NECESITAS
+---------------------------------------------------------------------
+
+ - Tu ROM de Pokémon Platinum (USA), versión Rev 0 (serie 3541).
+   NO sirve una ROM que ya tenga Renegade u otro parche: tiene que
+   ser el Platino original, sin tocar.
+
+ - Uno de los parches (elige la tasa de shiny que quieras):
+     Following Renegade QoL ES (1 entre 100).xdelta
+     Following Renegade QoL ES (1 entre 500).xdelta
+     Following Renegade QoL ES (1 entre 4096).xdelta
+
+ - Un programa para aplicar parches xdelta. Cualquiera de estos:
+     * Delta Patcher (Windows, Mac y Linux)
+     * Rom Patcher JS (en el navegador, sin instalar nada)
+     * UniPatcher (Android)
+
+
+---------------------------------------------------------------------
+ 2. PARCHEAR CON DELTA PATCHER (PC)
+---------------------------------------------------------------------
+
+ 1) Abre Delta Patcher.
+ 2) En "Original file", elige tu ROM de Pokémon Platinum (USA).
+ 3) En "XDelta patch", elige el parche que quieras.
+ 4) Pulsa "Apply patch".
+ 5) Si sale un mensaje de que el parche se ha aplicado
+    correctamente, ya está.
+
+ IMPORTANTE: según cómo esté configurado, Delta Patcher puede
+ modificar directamente el archivo que eliges como original.
+ Haz SIEMPRE una copia de tu ROM antes de parchear y parchea la copia.
+
+
+---------------------------------------------------------------------
+ 3. PARCHEAR CON ROM PATCHER JS (NAVEGADOR)
+---------------------------------------------------------------------
+
+ 1) Entra en la web de Rom Patcher JS.
+ 2) En "ROM file", elige tu ROM de Pokémon Platinum (USA).
+ 3) En "Patch file", elige el parche.
+ 4) Pulsa "Apply patch" y se descargará la ROM parcheada.
+
+
+---------------------------------------------------------------------
+ 4. PARCHEAR CON UNIPATCHER (ANDROID)
+---------------------------------------------------------------------
+
+ 1) Abre UniPatcher.
+ 2) Elige el parche en "Patch file" y tu ROM en "ROM file".
+ 3) Pulsa el botón de aplicar y espera a que termine.
+
+
+---------------------------------------------------------------------
+ 5. COMPROBAR LA ROM (OPCIONAL)
+---------------------------------------------------------------------
+
+ Si quieres asegurarte de que todo está bien, puedes comprobar el
+ SHA-1 de la ROM.
+
+ En Windows: abre una ventana de comandos (cmd) en la carpeta de la
+ ROM y escribe:
+
+     certutil -hashfile "nombre de tu rom.nds" SHA1
+
+ Rom Patcher JS también te enseña el SHA-1 al cargar la ROM.
+
+ ROM ORIGINAL (antes de parchear), Pokémon Platinum USA Rev 0:
+     ce81046eda7d232513069519cb2085349896dec7
+
+ ROM YA PARCHEADA:
+     1 entre 100  ->  31b2e48e19dc281d98ca0b10974cd2b93c44be75
+     1 entre 500  ->  f385f65a76a6f394d8f4961f004c9ce72695d608
+     1 entre 4096 ->  54e3263e64ee841c52e202a65fd90329279b9c27
+
+
+---------------------------------------------------------------------
+ 6. SI ALGO FALLA
+---------------------------------------------------------------------
+
+ "Checksum mismatch", "source file is incorrect" o similar:
+   Tu ROM base no es la correcta. Lo más habitual:
+     - Es la versión Rev 1 del Platino en vez de la Rev 0.
+     - Es una ROM europea o española en vez de la USA.
+     - Ya tenía otro parche aplicado (Renegade, traducción, etc.).
+     - Es una ROM "recortada" (trimmed), más pequeña de lo normal.
+
+ El juego no arranca o se queda en negro:
+   Comprueba el SHA-1 de la ROM parcheada (apartado 5). Si no
+   coincide, vuelve a parchear desde una ROM original limpia.
+
+ No apliques el parche dos veces ni sobre una ROM ya parcheada.
+
+
+---------------------------------------------------------------------
+ Créditos: Drayano (Renegade Platinum), Mikelan98 y AdAstra
+ (Following Platinum), chensquared-art (integración), Drakyem
+ (traducción de Renegade), christt105 (traducción de Following y
+ versión combinada), Ratchet83 (Renegade QoL).
+ Esta edición: Rez (@Rez_PKMN).
+=====================================================================
