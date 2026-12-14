@@ -1,4 +1,5 @@
 
+
 # Following Renegade Platinum QoL (ES)
 
 Edición en español de **Pokémon Following Renegade Platinum** con mejoras de calidad de vida, un Kit de Entrenador ampliado y tres tasas de shiny a elegir.
@@ -44,9 +45,9 @@ ROM resultante de cada versión:
 
 | Versión | SHA-1 |
 |---|---|
-| 1 entre 100 | `31b2e48e19dc281d98ca0b10974cd2b93c44be75` |
-| 1 entre 500 | `f385f65a76a6f394d8f4961f004c9ce72695d608` |
-| 1 entre 4096 | `54e3263e64ee841c52e202a65fd90329279b9c27` |
+| 1 entre 100 | `b52308d1a4ab8bcf8500a2ab42c5b860c509c837` |
+| 1 entre 500 | `7959168406e0fb7a6217258b9be799337bc57ebf` |
+| 1 entre 4096 | `2c3efc60173f50c7669d32414c5887f842906ec6` |
 
 ## Novedades de esta edición
 
@@ -112,11 +113,17 @@ Como un Pokémon de nivel 100 en la 4.ª generación, un Pokémon en el límite 
 
 ### Correcciones
 
+- **Vuelo del Kit de Entrenador (corregido en v1.1):** en la v1.0, el Vuelo del Kit te dejaba en un punto cualquiera de la ciudad, a veces dentro de un árbol o de un edificio, sin poder moverte. Ahora aterrizas en el mismo sitio que con la MO Vuelo, delante del Centro Pokémon. Este fallo venía del Renegade QoL original.
 - **Cuelgue al hacer soft reset (fallo de Following Platinum):** al hacer soft reset (L+R+START+SELECT), el juego podía quedarse congelado en la intro o en la pantalla de título, con la música sonando y sin responder a los botones. Está corregido y el soft reset funciona con normalidad, también para hacer reset en busca de shiny.
 
 ### Créditos en el juego
 
 El texto del Profesor al empezar partida y la información del PC de la casa del jugador incluyen los créditos de esta edición.
+
+## Historial de versiones
+
+- **v1.1:** corregido el punto de aterrizaje del Vuelo del Kit de Entrenador.
+- **v1.0:** primera versión pública.
 
 ## Notas
 
