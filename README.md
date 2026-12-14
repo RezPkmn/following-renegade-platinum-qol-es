@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36333647/README.md)
+
 # Following Renegade Platinum QoL (ES)
 
 Edición en español de **Pokémon Following Renegade Platinum** con mejoras de calidad de vida, un Kit de Entrenador ampliado y tres tasas de shiny a elegir.
