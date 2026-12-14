@@ -1,4 +1,4 @@
-﻿o-------------------------------------o
+o-------------------------------------o
 | Pokémon Renegade Platinum           |
 | Frequently Asked Questions (v1.3.0) |
 o-------------------------------------o
@@ -6,10 +6,7 @@ o-------------------------------------o
 ===================================================================================================
 P: ¿Puedo randomizar Renegade Platinum?
 ===================================================================================================
-- No, no es posible hacerlo con el Universal Pokémon Randomizer.
-- "Archivos expandidos" significa que la ubicación de los archivos internos es distinta a lo habitual, y el U.P.R no sabe qué hacer frente a esto.
-- Aun así, puedes hacerlo manualmente reemplazando archivos de un Platino normal randomizado (ROM de USA). Sigue las instrucciones del documento "Instrucciones para Randomizar".
-- Ese método está pensado para el Renegade Platinum normal y no se ha probado con Following Renegade Platinum QoL (ES). Haz siempre una copia de tu ROM y de tu partida.
+- De momento, no. No es posible con el Universal Pokémon Randomizer normal, y todavía no hay ningún método probado para Following Renegade Platinum QoL (ES).
 
 ===================================================================================================
 P: ¿Afecta el cambio de probabilidad de Pokémon variocolor al Pokéradar?
